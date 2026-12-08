@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Restauração de Carenagens e Plásticos Injetados de Motos — NALDO Estética Automotiva</title>
+
+  <link id="dynamic-favicon" rel="icon" type="image/jpeg" href="67444_2.jpeg" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:ital,wght@0,800;0,900;1,900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            naldo: {
+              royal: '#0F3E6E',
+              royalLight: '#165594',
+              cyan: '#0095EB',
+              electric: '#1DA1F2',
+              dark: '#0D1117',
+              charcoal: '#111317',
+              silver: '#E2E8F0'
+            }
+          },
+          boxShadow: {
+            'cyan-glow': '0 0 28px rgba(0, 149, 235, 0.45)',
+            'metallic': '0 10px 30px -5px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.15)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0D1117;
+      color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    .naldo-hero-bg {
+      background: radial-gradient(circle at 75% 20%, rgba(29, 161, 242, 0.25) 0%, transparent 50%),
+                  radial-gradient(circle at 15% 80%, rgba(0, 149, 235, 0.22) 0%, transparent 45%),
+                  linear-gradient(160deg, #0F3E6E 0%, #165594 45%, #0D1117 100%);
+    }
+
+    .metallic-card {
+      background: linear-gradient(145deg, rgba(22, 85, 148, 0.22) 0%, rgba(17, 19, 23, 0.94) 100%);
+      border: 1px solid rgba(226, 232, 240, 0.14);
+      backdrop-filter: blur(12px);
+    }
+
+    .metallic-border-glow {
+      position: relative;
+    }
+    .metallic-border-glow::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.42), rgba(0,149,235,0.65), rgba(15,62,110,0.2));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: rgba(255, 255, 255, 0.15);
+      height: 8px;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFFFFF 0%, #1DA1F2 100%);
+      border: 3px solid #0F3E6E;
+      cursor: pointer;
+      box-shadow: 0 0 12px rgba(29, 161, 242, 0.85);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+
+    @keyframes shineSweep {
+      0% { transform: translateX(-100%) skewX(-20deg); }
+      100% { transform: translateX(250%) skewX(-20deg); }
+    }
+    .btn-shine {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shine::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.35) 50%, rgba(255,255,255,0) 100%);
+      animation: shineSweep 3.5s infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-naldo-cyan selection:text-white">
+
+  <!-- Barra de Aviso Superior -->
+  <div class="bg-gradient-to-r from-naldo-dark via-naldo-royal to-naldo-dark border-b border-white/10 py-2 px-4 text-center text-xs sm:text-sm font-medium text-naldo-silver">
+    <span class="inline-flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-naldo-electric animate-ping"></span>
+      <span><strong class="text-white">OFERTA DE LANÇAMENTO • VAGAS LIMITADAS:</strong> Domine a restauração de carenagens pigmentadas de motos sem repintar com <strong class="text-naldo-electric">50% OFF</strong> hoje!</span>
+    </span>
+  </div>
+
+  <!-- 1. CABEÇALHO / NAVBAR -->
+  <header class="sticky top-0 z-40 bg-naldo-dark/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group" aria-label="NALDO Estética Automotiva e Lava a Jato">
+        <div class="relative flex items-center justify-center bg-[#000000] border border-white/20 rounded-2xl p-1.5 shadow-metallic group-hover:border-naldo-electric/70 transition-all">
+          <img
+            src="67444_2.jpeg"
+            alt="NALDO Estética Automotiva e Lava a Jato"
+            class="naldo-brand-logo h-16 sm:h-[72px] w-auto max-w-[180px] sm:max-w-[210px] object-contain rounded-xl block"
+          />
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-naldo-silver">
+        <a href="#o-curso" class="hover:text-naldo-electric transition-colors">O Curso</a>
+        <a href="#antes-depois" class="hover:text-naldo-electric transition-colors">Antes &amp; Depois</a>
+        <a href="#modulos" class="hover:text-naldo-electric transition-colors">Módulos</a>
+        <a href="#simulador" class="hover:text-naldo-electric transition-colors">Simulador de Lucro</a>
+        <a href="#bonus" class="hover:text-naldo-electric transition-colors">Bônus</a>
+        <a href="#garantia" class="hover:text-naldo-electric transition-colors">Garantia</a>
+        <a href="#faq" class="hover:text-naldo-electric transition-colors">Dúvidas</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <a href="https://wa.me/5588921597936?text=Ol%C3%A1%20Naldo!%20Quero%20saber%20mais%20sobre%20o%20Curso%20de%20Restaura%C3%A7%C3%A3o%20de%20Carenagens%20de%20Motos." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-emerald-300 font-bold text-xs transition-all">
+          <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i>
+          <span>(88) 9 2159-7936</span>
+        </a>
+        <a href="#oferta" class="btn-shine bg-gradient-to-r from-naldo-cyan to-naldo-electric hover:from-naldo-electric hover:to-naldo-cyan text-white font-bold text-xs sm:text-sm px-4 sm:px-5 py-3 rounded-xl shadow-cyan-glow transition-all transform hover:-translate-y-0.5">
+          Quero Me Matricular
+        </a>
+        <button id="mobile-menu-btn" aria-label="Abrir Menu" class="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-white hover:bg-white/10">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-naldo-charcoal border-b border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#o-curso" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-naldo-silver hover:bg-naldo-royal/40 hover:text-white">O Curso</a>
+      <a href="#antes-depois" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-naldo-silver hover:bg-naldo-royal/40 hover:text-white">Antes &amp; Depois Reais</a>
+      <a href="#modulos" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-naldo-silver hover:bg-naldo-royal/40 hover:text-white">Módulos do Curso</a>
+      <a href="#simulador" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-naldo-silver hover:bg-naldo-royal/40 hover:text-white">Simulador de Lucro</a>
+      <a href="#bonus" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-naldo-silver hover:bg-naldo-royal/40 hover:text-white">Bônus Exclusivos</a>
+      <a href="#garantia" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-naldo-silver hover:bg-naldo-royal/40 hover:text-white">Garantia de 7 Dias</a>
+      <a href="#faq" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-naldo-silver hover:bg-naldo-royal/40 hover:text-white">Perguntas Frequentes</a>
+    </div>
+  </header>
+
+  <!-- 2. SEÇÃO HERO FOCADA EM CARENAGENS E PLÁSTICOS INJETADOS DE MOTOS -->
+  <section id="o-curso" class="naldo-hero-bg relative pt-10 pb-20 lg:pt-16 lg:pb-24 border-b border-white/10 overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-naldo-electric to-transparent opacity-70"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-naldo-dark/80 border border-naldo-electric/50 text-naldo-electric text-xs sm:text-sm font-extrabold uppercase tracking-wide shadow-sm">
+            <i class="fa-solid fa-star text-amber-400"></i>
+            <span>O MAIOR CURSO DE RECUPERAÇÃO DE PLÁSTICOS DE MOTO DO BRASIL</span>
+          </div>
+
+          <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-[50px] leading-[1.12] tracking-tight text-white">
+            CURSO DE RESTAURAÇÃO DE <span class="text-naldo-electric">CARENAGENS E PLÁSTICOS INJETADOS</span> DE MOTOS
+          </h1>
+
+          <p class="text-base sm:text-lg text-naldo-silver leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Aprenda o método prático para recuperar <strong class="text-white">carenagens queimadas de sol, riscadas, foscas, esbranquiçadas e ressecadas</strong> — devolvendo o <strong class="text-naldo-electric">brilho profundo e espelhado de pintura automotiva</strong> sem precisar repintar ou trocar a peça original. Fature alto com estética de motocicletas!
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs font-semibold text-white pt-1">
+            <div class="flex items-center justify-center lg:justify-start gap-2 bg-naldo-dark/60 border border-white/10 px-3 py-2.5 rounded-xl">
+              <i class="fa-solid fa-circle-check text-naldo-electric"></i>
+              <span>100% Online em Vídeos</span>
+            </div>
+            <div class="flex items-center justify-center lg:justify-start gap-2 bg-naldo-dark/60 border border-white/10 px-3 py-2.5 rounded-xl">
+              <i class="fa-solid fa-circle-check text-naldo-electric"></i>
+              <span>Acesso Vitalício</span>
+            </div>
+            <div class="flex items-center justify-center lg:justify-start gap-2 bg-naldo-dark/60 border border-white/10 px-3 py-2.5 rounded-xl">
+              <i class="fa-solid fa-circle-check text-naldo-electric"></i>
+              <span>Certificado Incluso</span>
+            </div>
+            <div class="flex items-center justify-center lg:justify-start gap-2 bg-naldo-dark/60 border border-white/10 px-3 py-2.5 rounded-xl">
+              <i class="fa-solid fa-circle-check text-naldo-electric"></i>
+              <span>Suporte com Naldo</span>
+            </div>
+          </div>
+
+          <div class="metallic-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 border border-naldo-electric/30">
+            <div class="flex items-center gap-3.5 text-left">
+              <button onclick="openPreviewModal()" class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-naldo-cyan to-naldo-electric flex items-center justify-center shrink-0 shadow-cyan-glow hover:scale-105 transition-transform cursor-pointer" aria-label="Assistir Aula Demonstrativa">
+                <i class="fa-solid fa-play text-white text-xl ml-0.5"></i>
+              </button>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-naldo-electric">Veja Uma Aula Por Dentro</span>
+                <p class="text-sm font-bold text-white leading-snug">Restaure carenagem frontal, lateral/rabeta, aba do tanque e paralama dianteiro</p>
+              </div>
+            </div>
+            <button onclick="openPreviewModal()" class="shrink-0 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition-all cursor-pointer">
+              Assistir Prévia
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-5">
+          <div class="bg-[#000000] border-2 border-naldo-electric/50 rounded-3xl p-4 shadow-cyan-glow relative overflow-hidden">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-1 rounded-full bg-naldo-royal/70 border border-naldo-electric/40 text-[10px] font-bold uppercase tracking-wider text-naldo-electric">
+                Escola Oficial
+              </span>
+            </div>
+            <div class="w-48 sm:w-56 h-48 sm:h-56 mx-auto bg-[#000000] rounded-2xl flex items-center justify-center overflow-hidden">
+              <img
+                src="67444_2.jpeg"
+                alt="Logo Oficial NALDO Estética Automotiva e Lava a Jato"
+                class="naldo-brand-logo w-full h-full object-contain block"
+              />
+            </div>
+          </div>
+
+          <div class="metallic-card metallic-border-glow rounded-3xl p-6 text-center shadow-metallic">
+            <span class="inline-block px-3 py-1 rounded-full bg-naldo-cyan/20 border border-naldo-electric/40 text-naldo-electric text-[11px] font-extrabold uppercase tracking-wider">
+              Oferta de Lançamento • Vagas Limitadas
+            </span>
+            <p class="text-xs sm:text-sm text-naldo-silver mt-3">
+              De <span class="line-through text-red-400">R$ 597,00</span> por apenas 12x de
+            </p>
+            <div class="font-display font-black text-4xl sm:text-5xl text-white mt-1 tracking-tight">
+              R$ 29,64
+            </div>
+            <p class="text-sm font-bold text-emerald-400 mt-1">
+              ou R$ 297,00 à vista no PIX
+            </p>
+
+            <button onclick="openCheckoutModal()" class="btn-shine mt-5 w-full bg-gradient-to-r from-naldo-cyan to-naldo-electric hover:from-naldo-electric hover:to-naldo-cyan text-white font-black text-sm sm:text-base py-4 px-5 rounded-2xl shadow-cyan-glow transition-all transform hover:-translate-y-0.5 cursor-pointer">
+              GARANTIR MINHA VAGA AGORA
+              <span class="block text-[11px] font-semibold opacity-90 mt-0.5">(QUERO ME INSCREVER)</span>
+            </button>
+
+            <div class="mt-3.5 flex flex-wrap items-center justify-center gap-2 text-[11px] text-naldo-silver">
+              <span><i class="fa-solid fa-shield-check text-emerald-400 mr-1"></i>Compra 100% Segura</span>
+              <span>•</span>
+              <span>7 Dias de Garantia</span>
+              <span>•</span>
+              <span>Acesso Imediato</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. GALERIA REAL DE RESULTADOS ANTES & DEPOIS EM CARENAGENS DE MOTO -->
+  <section id="antes-depois" class="py-20 bg-naldo-charcoal border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-naldo-cyan/15 border border-naldo-electric/40 text-naldo-electric text-xs font-extrabold uppercase tracking-wider">
+          <i class="fa-solid fa-camera"></i> Resultados Reais — Antes e Depois de Carenagens
+        </span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl text-white mt-3">
+          VEJA O PODER DA RESTAURAÇÃO DE CARENAGENS DE MOTO
+        </h2>
+        <p class="text-naldo-silver text-sm sm:text-base mt-2">
+          Fotos reais de peças de plástico injetado pigmentado recuperadas com o nosso método — <strong class="text-white">sem repintura e preservando a originalidade da moto</strong>. Clique em qualquer foto para ampliar em tela cheia!
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- 1ª Imagem: Carenagem Frontal -->
+        <div class="metallic-card rounded-2xl overflow-hidden border border-white/15 hover:border-naldo-electric/60 transition-all group flex flex-col">
+          <div class="relative aspect-square bg-naldo-dark overflow-hidden cursor-pointer" onclick="openLightbox('65127.jpeg', 'Carenagem Frontal', 'Plástico injetado oxidado pelo sol e riscado restaurado com reflexo espelhado de fábrica sem repintar.')">
+            <img
+              src="65127.jpeg"
+              alt="Antes e Depois Carenagem Frontal"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-black/75 border border-white/20 flex items-center justify-center text-white text-xs opacity-90 group-hover:bg-naldo-cyan transition-colors">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="p-4 text-center bg-naldo-dark/80 border-t border-white/10">
+            <h3 class="font-display font-extrabold text-base text-white">Carenagem Frontal</h3>
+            <p class="text-xs text-naldo-silver mt-1">Remoção de oxidação solar e brilho espelhado OEM</p>
+          </div>
+        </div>
+
+        <!-- 2ª Imagem: Lateral / Rabeta -->
+        <div class="metallic-card rounded-2xl overflow-hidden border border-white/15 hover:border-naldo-electric/60 transition-all group flex flex-col">
+          <div class="relative aspect-square bg-naldo-dark overflow-hidden cursor-pointer" onclick="openLightbox('65129.jpeg', 'Lateral / Rabeta', 'Nivelamento completo de plástico queimado de sol com reflexo cristalino e proteção UV duradoura.')">
+            <img
+              src="65129.jpeg"
+              alt="Antes e Depois Lateral / Rabeta"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-black/75 border border-white/20 flex items-center justify-center text-white text-xs opacity-90 group-hover:bg-naldo-cyan transition-colors">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="p-4 text-center bg-naldo-dark/80 border-t border-white/10">
+            <h3 class="font-display font-extrabold text-base text-white">Lateral / Rabeta</h3>
+            <p class="text-xs text-naldo-silver mt-1">Brilho intenso e proteção UV de longa duração</p>
+          </div>
+        </div>
+
+        <!-- 3ª Imagem: Aba do Tanque -->
+        <div class="metallic-card rounded-2xl overflow-hidden border border-white/15 hover:border-naldo-electric/60 transition-all group flex flex-col">
+          <div class="relative aspect-square bg-naldo-dark overflow-hidden cursor-pointer" onclick="openLightbox('65135.jpeg', 'Aba do Tanque', 'Técnica segura que remove arranhões severos e ressecamento ao redor dos grafismos sem danificar a peça.')">
+            <img
+              src="65135.jpeg"
+              alt="Antes e Depois Aba do Tanque"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-black/75 border border-white/20 flex items-center justify-center text-white text-xs opacity-90 group-hover:bg-naldo-cyan transition-colors">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="p-4 text-center bg-naldo-dark/80 border-t border-white/10">
+            <h3 class="font-display font-extrabold text-base text-white">Aba do Tanque</h3>
+            <p class="text-xs text-naldo-silver mt-1">Eliminação de riscos profundos e ressecamento</p>
+          </div>
+        </div>
+
+        <!-- 4ª Imagem: Paralama Dianteiro -->
+        <div class="metallic-card rounded-2xl overflow-hidden border border-white/15 hover:border-naldo-electric/60 transition-all group flex flex-col">
+          <div class="relative aspect-square bg-naldo-dark overflow-hidden cursor-pointer" onclick="openLightbox('65137.jpeg', 'Paralama Dianteiro', 'Recuperação total da cor vermelha profunda e nivelamento de micro-riscos sem perder o polímero original.')">
+            <img
+              src="65137.jpeg"
+              alt="Antes e Depois Paralama Dianteiro"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute bottom-3 right-3 w-9 h-9 rounded-full bg-black/75 border border-white/20 flex items-center justify-center text-white text-xs opacity-90 group-hover:bg-naldo-cyan transition-colors">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </div>
+          <div class="p-4 text-center bg-naldo-dark/80 border-t border-white/10">
+            <h3 class="font-display font-extrabold text-base text-white">Paralama Dianteiro</h3>
+            <p class="text-xs text-naldo-silver mt-1">De esbranquiçado e fosco para acabamento de vitrine</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUE RESTAURAR CARENAGENS DE MOTO DÁ TANTO LUCRO -->
+  <section class="py-16 bg-naldo-dark border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-naldo-electric font-bold text-xs uppercase tracking-widest">Mercado Gigante no Brasil</span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl text-white mt-2">
+          Por que donos de moto e lojistas pagam à vista por esse serviço
+        </h2>
+        <p class="text-naldo-silver text-sm sm:text-base mt-3">
+          Um kit de carenagens originais Honda ou Yamaha custa caro e repintar plástico injetado comum costuma descascar com o tempo. Com o método NALDO, você <strong class="text-white">revitaliza a própria peça original</strong> com custo mínimo e acabamento de vitrine!
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="metallic-card rounded-2xl p-6 hover:border-naldo-electric/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-naldo-royal/60 border border-naldo-electric/40 flex items-center justify-center text-naldo-electric text-xl mb-4">
+            <i class="fa-solid fa-motorcycle"></i>
+          </div>
+          <h3 class="font-bold text-lg text-white mb-2">Milhões de Motos Queimadas de Sol</h3>
+          <p class="text-sm text-naldo-silver leading-relaxed">
+            CG Titan, Fan, Start, Bros, XRE, Biz, Pop e Crosser ficam estacionadas no sol o dia inteiro. O plástico injetado vermelho, azul, preto ou branco fica fosco e esbranquiçado rapidamente.
+          </p>
+        </div>
+
+        <div class="metallic-card rounded-2xl p-6 hover:border-naldo-electric/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-naldo-royal/60 border border-naldo-electric/40 flex items-center justify-center text-naldo-electric text-xl mb-4">
+            <i class="fa-solid fa-sack-dollar"></i>
+          </div>
+          <h3 class="font-bold text-lg text-white mb-2">Lucro Líquido Acima de 85% por Moto</h3>
+          <p class="text-sm text-naldo-silver leading-relaxed">
+            Você gasta em média R$ 15 a R$ 25 de insumos para fazer um kit completo de moto (frente, paralama, abas e rabeta) e cobra facilmente de R$ 180 a R$ 350 pelo serviço.
+          </p>
+        </div>
+
+        <div class="metallic-card rounded-2xl p-6 hover:border-naldo-electric/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-naldo-royal/60 border border-naldo-electric/40 flex items-center justify-center text-naldo-electric text-xl mb-4">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+          <h3 class="font-bold text-lg text-white mb-2">Parceria Direta com Revendas de Motos</h3>
+          <p class="text-sm text-naldo-silver leading-relaxed">
+            Lojistas de motos seminovas precisam deixar as motos brilhando para vender rápido sem gastar com pintura. Um único lojista parceiro te manda de 5 a 15 motos por semana!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GRADE CURRICULAR COMPLETA -->
+  <section id="modulos" class="py-20 bg-naldo-charcoal border-b border-white/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-naldo-electric font-bold text-xs uppercase tracking-widest">O Que Você Vai Aprender</span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl text-white mt-2">
+          Grade Curricular Completa • Do Zero ao Brilho Espelhado
+        </h2>
+        <p class="text-naldo-silver text-sm sm:text-base mt-2">
+          Clique em cada módulo abaixo para conferir todas as aulas práticas gravadas na bancada.
+        </p>
+      </div>
+
+      <div class="space-y-4" id="accordion-container">
+        <div class="accordion-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="accordion-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-naldo-royal border border-naldo-electric/50 flex items-center justify-center font-display font-black text-naldo-electric shrink-0">01</span>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-naldo-electric">Base Técnica</span>
+                <h3 class="font-bold text-base sm:text-lg text-white">Módulo 01: Identificação de Plásticos Injetados Pigmentados de Moto (PP, ABS, PE)</h3>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-naldo-silver transition-transform duration-300 rotate-180"></i>
+          </button>
+          <div class="accordion-content px-6 pb-6 pt-1 text-sm text-naldo-silver border-t border-white/10">
+            <ul class="space-y-2.5 mt-3">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Diferença entre plástico pigmentado na massa (como carenagens Honda/Yamaha originais) e peças repintadas com verniz PU.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Identificação dos polímeros PP (Polipropileno), ABS e PE (Polietileno) e como cada um reage ao calor e ao polimento.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Diagnóstico de oxidação solar profunda, ressecamento, riscos de chave/capacete e manchas químicas.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="accordion-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-naldo-royal border border-naldo-electric/50 flex items-center justify-center font-display font-black text-naldo-electric shrink-0">02</span>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-naldo-electric">Preparação de Bancada</span>
+                <h3 class="font-bold text-base sm:text-lg text-white">Módulo 02: Descontaminação, Limpeza Química e Preparação da Carenagem</h3>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-naldo-silver transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content hidden px-6 pb-6 pt-1 text-sm text-naldo-silver border-t border-white/10">
+            <ul class="space-y-2.5 mt-3">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Remoção total de ceras velhas, silicone de lava-jato, graxa de corrente e oleosidade impregnada nos poros.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Isolamento e cuidado técnico ao redor de adesivos e grafismos originais da moto para não levantar pontas.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Quando trabalhar com a peça desmontada na bancada vs. restauração rápida com a carenagem montada na moto.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="accordion-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-naldo-royal border border-naldo-electric/50 flex items-center justify-center font-display font-black text-naldo-electric shrink-0">03</span>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-naldo-electric">Segredo do Método</span>
+                <h3 class="font-bold text-base sm:text-lg text-white">Módulo 03: Técnica de Termorrestauração e Nivelamento Passo a Passo</h3>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-naldo-silver transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content hidden px-6 pb-6 pt-1 text-sm text-naldo-silver border-t border-white/10">
+            <ul class="space-y-2.5 mt-3">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Regulagem exata de temperatura, vazão de ar e distância de passe para revitalizar a pigmentação original do plástico.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Como eliminar o aspecto esbranquiçado de paralamas e carenagens frontais sem ondular ou deformar a peça.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Lixamento técnico controlado para nivelar arranhões mais fundos antes do acabamento.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="accordion-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-naldo-royal border border-naldo-electric/50 flex items-center justify-center font-display font-black text-naldo-electric shrink-0">04</span>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-naldo-electric">Reflexo Espelhado</span>
+                <h3 class="font-bold text-base sm:text-lg text-white">Módulo 04: Refino, Polimento Técnico e Remoção de Riscos</h3>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-naldo-silver transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content hidden px-6 pb-6 pt-1 text-sm text-naldo-silver border-t border-white/10">
+            <ul class="space-y-2.5 mt-3">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Setup ideal de politriz (roto-orbital ou rotativa), boinas e compostos que não aquecem demais o plástico injetado.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Etapas de corte, refino e lustro para alcançar o brilho profundo de espelho em carenagens vermelhas, pretas, azuis e brancas.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Acabamento manual em quinas, vincos e entradas de ar onde a boina não alcança.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="accordion-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <div class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-naldo-royal border border-naldo-electric/50 flex items-center justify-center font-display font-black text-naldo-electric shrink-0">05</span>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-naldo-electric">Proteção &amp; Faturamento</span>
+                <h3 class="font-bold text-base sm:text-lg text-white">Módulo 05: Proteção UV de Alta Durabilidade, Vitrificação e Precificação para Motos</h3>
+              </div>
+            </div>
+            <i class="fa-solid fa-chevron-down text-naldo-silver transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content hidden px-6 pb-6 pt-1 text-sm text-naldo-silver border-t border-white/10">
+            <ul class="space-y-2.5 mt-3">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Aplicação de selantes e vitrificadores com filtro UV para impedir que o sol queime novamente a carenagem.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Como precificar por peça avulsa (paralama, frente, aba) ou combo completo da moto com margem alta.</span></li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-naldo-electric mt-1"></i><span>Estratégia de captação: como fechar contratos recorrentes com lojistas de motos seminovas, motoboys e oficinas.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SIMULADOR INTERATIVO DE FATURAMENTO E LUCRO -->
+  <section id="simulador" class="py-20 bg-gradient-to-b from-naldo-dark via-naldo-royal/30 to-naldo-dark border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-naldo-cyan/15 border border-naldo-electric/40 text-naldo-electric text-xs font-bold uppercase tracking-wider">
+          <i class="fa-solid fa-calculator"></i> Simulador de Ganhos com Motos
+        </span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl text-white mt-3">
+          Quanto Você Pode Faturar Restaurando Carenagens
+        </h2>
+        <p class="text-naldo-silver text-sm sm:text-base mt-2">
+          Ajuste a quantidade de motos por semana e o valor médio cobrado pelo kit de carenagens para ver sua projeção real de lucro.
+        </p>
+      </div>
+
+      <div class="metallic-card metallic-border-glow rounded-3xl p-6 sm:p-10 shadow-metallic">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+          <div class="lg:col-span-7 space-y-8">
+            <div class="bg-naldo-dark/70 border border-white/10 rounded-2xl p-5">
+              <div class="flex justify-between items-center mb-3">
+                <label for="motosPerWeek" class="text-sm sm:text-base font-semibold text-white">
+                  Motos / Kits de carenagens restaurados por semana
+                </label>
+                <span id="motosPerWeekValue" class="px-3.5 py-1 rounded-xl bg-naldo-cyan text-white font-display font-black text-base sm:text-lg">
+                  6 motos
+                </span>
+              </div>
+              <input type="range" id="motosPerWeek" min="1" max="25" value="6" class="w-full" />
+              <div class="flex justify-between text-xs text-naldo-silver mt-2">
+                <span>1 moto/sem (Renda extra)</span>
+                <span>12 motos/sem</span>
+                <span>25 motos/sem (Estética + Lojistas)</span>
+              </div>
+            </div>
+
+            <div class="bg-naldo-dark/70 border border-white/10 rounded-2xl p-5">
+              <div class="flex justify-between items-center mb-3">
+                <label for="avgTicket" class="text-sm sm:text-base font-semibold text-white">
+                  Valor médio cobrado por moto (Ticket Médio)
+                </label>
+                <span id="avgTicketValue" class="px-3.5 py-1 rounded-xl bg-naldo-electric text-white font-display font-black text-base sm:text-lg">
+                  R$ 220
+                </span>
+              </div>
+              <input type="range" id="avgTicket" min="150" max="350" step="10" value="220" class="w-full" />
+              <div class="flex justify-between text-xs text-naldo-silver mt-2">
+                <span>R$ 150 (Frente + Paralama)</span>
+                <span>R$ 250 (Kit Carenagens)</span>
+                <span>R$ 350 (Kit + Vitrificação UV)</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 text-xs sm:text-sm text-naldo-silver bg-naldo-royal/30 border border-naldo-electric/25 p-4 rounded-xl">
+              <i class="fa-solid fa-lightbulb text-naldo-electric text-lg mt-0.5"></i>
+              <p>
+                <strong class="text-white">Conta rápida do Naldo:</strong> Com custo médio de apenas <strong class="text-white">R$ 18 em insumos por moto</strong>, basta fazer <strong class="text-naldo-electric">2 motos</strong> para pagar 100% do curso e já colocar dinheiro no bolso!
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-gradient-to-br from-naldo-royal via-naldo-dark to-naldo-charcoal border border-naldo-electric/40 rounded-2xl p-6 sm:p-8 text-center shadow-cyan-glow">
+            <span class="text-xs font-bold uppercase tracking-widest text-naldo-electric">Seu Potencial de Ganhos</span>
+
+            <div class="mt-4 pb-4 border-b border-white/15">
+              <p class="text-xs text-naldo-silver">Lucro Líquido Semanal Estimado</p>
+              <div id="weeklyProfit" class="font-display font-black text-2xl sm:text-3xl text-emerald-400 mt-0.5">
+                R$ 1.212,00
+              </div>
+            </div>
+
+            <div class="mt-4 pb-4 border-b border-white/15">
+              <p class="text-sm text-naldo-silver">Faturamento Mensal Bruto</p>
+              <div id="monthlyRevenue" class="font-display font-black text-3xl sm:text-4xl text-white mt-1 tracking-tight">
+                R$ 5.280,00
+              </div>
+              <p class="text-xs text-emerald-400 font-semibold mt-1.5">
+                <i class="fa-solid fa-arrow-trend-up mr-1"></i> Lucro líquido mensal: <span id="monthlyProfit">R$ 4.848,00</span>
+              </p>
+            </div>
+
+            <div class="mt-4">
+              <p class="text-xs text-naldo-silver">Faturamento Anual Acumulado</p>
+              <div id="annualRevenue" class="font-display font-black text-2xl text-naldo-electric mt-0.5">
+                R$ 63.360,00
+              </div>
+            </div>
+
+            <a href="#oferta" class="btn-shine mt-6 w-full inline-flex items-center justify-center gap-2 bg-white text-naldo-royal hover:bg-naldo-silver font-extrabold text-sm sm:text-base py-3.5 px-6 rounded-xl transition-all shadow-lg">
+              <span>QUERO LUCRAR COM MOTOS</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BÔNUS EXCLUSIVOS & GARANTIA INCONDICIONAL DE 7 DIAS -->
+  <section id="bonus" class="py-20 bg-naldo-charcoal border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="px-3 py-1 rounded-full bg-naldo-electric/15 border border-naldo-electric/40 text-naldo-electric text-xs font-bold uppercase tracking-wider">
+          Presentes Inclusos na Sua Matrícula
+        </span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl text-white mt-3">
+          4 Bônus Exclusivos Para Acelerar Seus Resultados
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+        <div class="metallic-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-naldo-cyan/20 text-naldo-electric font-bold text-[11px] mb-3">
+              BÔNUS #01 • <span class="line-through text-naldo-silver">R$ 97</span> GRÁTIS
+            </span>
+            <h3 class="font-bold text-base text-white mb-2">Tabela de Precificação por Modelo de Moto</h3>
+            <p class="text-xs sm:text-sm text-naldo-silver leading-relaxed">
+              Guia pronto com valores sugeridos para Titan, Fan, Start, Bros, XRE, Biz, Pop, Fazer e Crosser — por peça avulsa ou kit completo.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 text-xs font-bold text-naldo-electric">
+            <i class="fa-solid fa-file-invoice-dollar mr-1"></i> PDF Editável Pronto
+          </div>
+        </div>
+
+        <div class="metallic-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-naldo-cyan/20 text-naldo-electric font-bold text-[11px] mb-3">
+              BÔNUS #02 • <span class="line-through text-naldo-silver">R$ 117</span> GRÁTIS
+            </span>
+            <h3 class="font-bold text-base text-white mb-2">Lista de Fornecedores e Produtos Testados</h3>
+            <p class="text-xs sm:text-sm text-naldo-silver leading-relaxed">
+              O catálogo exato de lixas, compostos polidores, boinas, vitrificadores UV e equipamentos com o melhor custo-benefício.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 text-xs font-bold text-naldo-electric">
+            <i class="fa-solid fa-box-open mr-1"></i> Economia Garantida
+          </div>
+        </div>
+
+        <div class="metallic-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-naldo-cyan/20 text-naldo-electric font-bold text-[11px] mb-3">
+              BÔNUS #03 • <span class="line-through text-naldo-silver">R$ 127</span> GRÁTIS
+            </span>
+            <h3 class="font-bold text-base text-white mb-2">Certificado Oficial NALDO Estética Automotiva</h3>
+            <p class="text-xs sm:text-sm text-naldo-silver leading-relaxed">
+              Certificado profissional de conclusão para você imprimir, emoldurar na sua oficina/estética e gerar autoridade imediata aos clientes.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 text-xs font-bold text-naldo-electric">
+            <i class="fa-solid fa-award mr-1"></i> Reconhecimento Profissional
+          </div>
+        </div>
+
+        <div class="metallic-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-naldo-cyan/20 text-naldo-electric font-bold text-[11px] mb-3">
+              BÔNUS #04 • <span class="line-through text-naldo-silver">R$ 147</span> GRÁTIS
+            </span>
+            <h3 class="font-bold text-base text-white mb-2">Grupo VIP de Suporte no WhatsApp</h3>
+            <p class="text-xs sm:text-sm text-naldo-silver leading-relaxed">
+              Tire dúvidas diretamente com o Naldo, envie fotos das carenagens dos seus clientes e receba orientação passo a passo.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/10 text-xs font-bold text-naldo-electric">
+            <i class="fa-brands fa-whatsapp mr-1"></i> Acompanhamento Direto
+          </div>
+        </div>
+      </div>
+
+      <div id="garantia" class="metallic-card metallic-border-glow rounded-3xl p-6 sm:p-10 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gradient-to-br from-naldo-cyan to-naldo-royal border-4 border-white/30 flex flex-col items-center justify-center shrink-0 shadow-cyan-glow">
+          <span class="font-display font-black text-3xl sm:text-4xl text-white leading-none">7</span>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-white mt-1">DIAS DE</span>
+          <span class="text-[10px] font-bold uppercase tracking-widest text-naldo-silver">GARANTIA</span>
+        </div>
+        <div class="text-center md:text-left">
+          <h3 class="font-display font-black text-xl sm:text-2xl text-white">
+            Risco Zero: Garantia Incondicional de 7 Dias
+          </h3>
+          <p class="text-sm sm:text-base text-naldo-silver mt-2 leading-relaxed">
+            Entre hoje, assista às aulas práticas de restauração de carenagens, baixe a tabela de preços e teste o método. Se por qualquer motivo você sentir que o treinamento não é para você, basta enviar uma mensagem dentro de 7 dias e devolvemos <strong class="text-white">100% do seu investimento</strong> sem burocracia e sem perguntas.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 7. PERGUNTAS FREQUENTES -->
+  <section id="faq" class="py-20 bg-naldo-dark border-b border-white/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-naldo-electric font-bold text-xs uppercase tracking-widest">Tire Suas Dúvidas</span>
+        <h2 class="font-display font-black text-2xl sm:text-4xl text-white mt-2">
+          Perguntas Frequentes Sobre a Técnica
+        </h2>
+      </div>
+
+      <div class="space-y-4">
+        <div class="faq-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="faq-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <span class="font-bold text-sm sm:text-base text-white">1. O resultado descasca ou sai depois de lavar a moto?</span>
+            <i class="fa-solid fa-plus text-naldo-electric transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-naldo-silver border-t border-white/10 pt-3">
+            <strong class="text-white">Não descasca!</strong> Diferente de repintura com tinta ou aplicação de silicone/pretinho que sai na água, nós trabalhamos diretamente na recuperação, nivelamento e polimento da própria pigmentação injetada do plástico original da moto, finalizando com proteção UV de alta durabilidade.
+          </div>
+        </div>
+
+        <div class="faq-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="faq-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <span class="font-bold text-sm sm:text-base text-white">2. Funciona em carenagens queimadas de sol há vários anos?</span>
+            <i class="fa-solid fa-plus text-naldo-electric transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-naldo-silver border-t border-white/10 pt-3">
+            <strong class="text-white">Sim!</strong> As fotos reais da galeria acima (carenagens frontais, laterais/rabetas, abas de tanque e paralamas dianteiros) são justamente de peças fortemente oxidadas, esbranquiçadas e ressecadas pelo sol intenso que voltaram ao brilho espelhado de fábrica.
+          </div>
+        </div>
+
+        <div class="faq-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="faq-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <span class="font-bold text-sm sm:text-base text-white">3. Precisa usar pistola de pintura ou repintar a carenagem?</span>
+            <i class="fa-solid fa-plus text-naldo-electric transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-naldo-silver border-t border-white/10 pt-3">
+            <strong class="text-white">Não precisa repintar!</strong> Essa é a maior vantagem competitiva do método: você não gasta com tinta, cabine de pintura nem corre o risco de alteração de tonalidade ou descascamento. A peça continua 100% original.
+          </div>
+        </div>
+
+        <div class="faq-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="faq-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <span class="font-bold text-sm sm:text-base text-white">4. Funciona em outras cores além do vermelho?</span>
+            <i class="fa-solid fa-plus text-naldo-electric transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-naldo-silver border-t border-white/10 pt-3">
+            <strong class="text-white">Com certeza!</strong> A técnica funciona em qualquer plástico injetado pigmentado <strong class="text-white">vermelho, preto, azul, branco, amarelo, laranja ou verde</strong> (como carenagens de Titan, Fan, Bros, XRE, Biz, Pop, Lander, Crosser e motos off-road).
+          </div>
+        </div>
+
+        <div class="faq-item metallic-card rounded-2xl overflow-hidden border border-white/15">
+          <button class="faq-header w-full px-6 py-5 flex items-center justify-between text-left hover:bg-white/5 transition-colors cursor-pointer">
+            <span class="font-bold text-sm sm:text-base text-white">5. Nunca trabalhei com estética automotiva. Consigo aprender?</span>
+            <i class="fa-solid fa-plus text-naldo-electric transition-transform duration-300"></i>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-naldo-silver border-t border-white/10 pt-3">
+            <strong class="text-white">Sim, do absoluto zero!</strong> As aulas mostram cada movimento na bancada em detalhes, quais produtos usar, quanto cobrar e ainda contam com nosso Grupo VIP no WhatsApp para você tirar dúvidas sempre que precisar.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. SEÇÃO DE OFERTA FINAL E CHECKOUT -->
+  <section id="oferta" class="py-20 bg-gradient-to-b from-naldo-charcoal to-naldo-dark relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,149,235,0.18)_0%,transparent_65%)] pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-10">
+        <span class="text-naldo-electric font-bold text-xs uppercase tracking-widest">Inscrição Imediata</span>
+        <h2 class="font-display font-black text-3xl sm:text-4xl text-white mt-2">
+          Garanta Sua Vaga com 50% de Desconto
+        </h2>
+      </div>
+
+      <div class="metallic-card metallic-border-glow rounded-3xl p-6 sm:p-10 shadow-metallic">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+          <div class="lg:col-span-6 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-naldo-royal text-white text-xs font-bold">
+              <i class="fa-solid fa-crown text-naldo-electric"></i> ACESSO COMPLETO + 4 BÔNUS
+            </div>
+            <h3 class="font-display font-black text-xl sm:text-2xl text-white">
+              Curso de Restauração de Carenagens e Plásticos Injetados de Motos
+            </h3>
+            <ul class="space-y-3 text-sm text-naldo-silver">
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-naldo-electric text-base"></i>
+                <span>Todos os 5 Módulos Práticos em Full HD</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-naldo-electric text-base"></i>
+                <span>Acesso Vitalício pelo celular ou computador</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-naldo-electric text-base"></i>
+                <span>Bônus 1: Tabela de Precificação por Modelo de Moto</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-naldo-electric text-base"></i>
+                <span>Bônus 2: Lista de Fornecedores e Produtos Testados</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-naldo-electric text-base"></i>
+                <span>Bônus 3: Certificado Oficial NALDO Estética Automotiva</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <i class="fa-solid fa-circle-check text-naldo-electric text-base"></i>
+                <span>Bônus 4: Grupo VIP de Suporte no WhatsApp</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-6 bg-naldo-dark/95 border border-naldo-electric/45 rounded-2xl p-6 sm:p-8 text-center">
+            <p class="text-xs sm:text-sm text-naldo-silver">
+              De <span class="line-through text-red-400">R$ 597,00</span> por apenas
+            </p>
+            <div class="mt-2">
+              <span class="text-sm font-bold text-naldo-electric">12x de</span>
+              <div class="font-display font-black text-4xl sm:text-5xl text-white tracking-tight">
+                R$ 29,64
+              </div>
+              <p class="text-sm text-emerald-400 font-bold mt-2 bg-emerald-500/10 border border-emerald-500/30 rounded-lg py-1.5 px-3 inline-block">
+                Ou R$ 297,00 à vista no PIX (50% OFF)
+              </p>
+            </div>
+
+            <button onclick="openCheckoutModal()" class="btn-shine mt-6 w-full bg-gradient-to-r from-naldo-cyan to-naldo-electric hover:from-naldo-electric hover:to-naldo-cyan text-white font-black text-base sm:text-lg py-4 px-6 rounded-2xl shadow-cyan-glow transition-all transform hover:-translate-y-0.5 cursor-pointer">
+              GARANTIR MINHA VAGA AGORA
+            </button>
+
+            <div class="mt-4 flex items-center justify-center gap-3 text-naldo-silver text-xs">
+              <span class="flex items-center gap-1"><i class="fa-brands fa-pix text-naldo-electric"></i> Pix Imediato</span>
+              <span>•</span>
+              <span class="flex items-center gap-1"><i class="fa-regular fa-credit-card text-naldo-electric"></i> Até 12x</span>
+              <span>•</span>
+              <span class="flex items-center gap-1"><i class="fa-solid fa-lock text-naldo-electric"></i> 7 Dias Garantia</span>
+            </div>
+
+            <div class="mt-5 pt-5 border-t border-white/10">
+              <p class="text-xs text-naldo-silver mb-2.5">Ficou com alguma dúvida antes de entrar?</p>
+              <a href="https://wa.me/5588921597936?text=Ol%C3%A1%20Naldo!%20Tenho%20interesse%20no%20Curso%20de%20Restaura%C3%A7%C3%A3o%20de%20Carenagens%20de%20Motos%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-emerald-300 font-bold text-xs sm:text-sm py-3 px-4 rounded-xl transition-all">
+                <i class="fa-brands fa-whatsapp text-lg text-emerald-400"></i>
+                <span>Falar no WhatsApp (88) 9 2159-7936</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-naldo-charcoal border-t border-white/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+          <div class="inline-flex items-center justify-center bg-[#000000] border border-white/20 rounded-2xl p-2.5 shadow-metallic">
+            <img
+              src="67444_2.jpeg"
+              alt="NALDO Estética Automotiva e Lava a Jato"
+              class="naldo-brand-logo w-44 sm:w-52 h-44 sm:h-52 object-contain rounded-xl block"
+            />
+          </div>
+          <p class="text-xs text-naldo-silver mt-2.5">
+            Especialistas em Restauração de Carenagens de Motos e Estética Automotiva Profissional.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-4 text-sm">
+          <a href="https://wa.me/5588921597936" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white transition-colors">
+            <i class="fa-brands fa-whatsapp text-naldo-electric"></i>
+            <span>(88) 9 2159-7936</span>
+          </a>
+          <a href="https://instagram.com/naldoesteticaautomotivo" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white transition-colors">
+            <i class="fa-brands fa-instagram text-naldo-electric"></i>
+            <span>@naldoesteticaautomotivo</span>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-white/10 text-center text-xs text-naldo-silver/70">
+        <p>Naldo Estética Automotiva &copy; 2026 Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a href="https://wa.me/5588921597936?text=Ol%C3%A1%20Naldo!%20Vim%20pela%20p%C3%A1gina%20do%20Curso%20de%20Restaura%C3%A7%C3%A3o%20de%20Carenagens%20de%20Motos." target="_blank" rel="noopener noreferrer" aria-label="Contato WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-lg flex items-center justify-center text-2xl transition-transform hover:scale-110">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- LIGHTBOX DE INSPEÇÃO DE FOTOS ANTES & DEPOIS -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/90 backdrop-blur-md">
+    <div class="metallic-card metallic-border-glow w-full max-w-2xl rounded-3xl p-5 sm:p-6 relative shadow-2xl">
+      <button onclick="closeLightbox()" aria-label="Fechar foto" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/80 hover:bg-naldo-cyan border border-white/20 flex items-center justify-center text-white cursor-pointer">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+      <div class="rounded-2xl overflow-hidden bg-black border border-white/15 aspect-square max-h-[65vh] mx-auto flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="Inspeção Antes e Depois" class="w-full h-full object-contain" />
+      </div>
+      <div class="mt-4 text-center">
+        <h3 id="lightbox-title" class="font-display font-black text-lg sm:text-xl text-white"></h3>
+        <p id="lightbox-desc" class="text-xs sm:text-sm text-naldo-silver mt-1"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE CHECKOUT / INSCRIÇÃO FUNCIONAL -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="metallic-card metallic-border-glow w-full max-w-lg rounded-3xl p-6 sm:p-8 relative shadow-2xl max-h-[92vh] overflow-y-auto">
+      <button onclick="closeCheckoutModal()" aria-label="Fechar" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div id="checkout-form-step">
+        <div class="flex items-center justify-between gap-3 mb-3 pr-8">
+          <div class="inline-flex items-center justify-center bg-[#000000] border border-white/20 rounded-xl p-1.5">
+            <img
+              src="67444_2.jpeg"
+              alt="NALDO Estética Automotiva e Lava a Jato"
+              class="naldo-brand-logo w-20 h-20 object-contain rounded-lg block"
+            />
+          </div>
+          <div class="flex items-center gap-1.5 text-naldo-electric text-xs font-bold uppercase tracking-wider">
+            <i class="fa-solid fa-lock"></i> Inscrição Segura
+          </div>
+        </div>
+        <h3 class="font-display font-black text-xl sm:text-2xl text-white">
+          Finalize sua Matrícula
+        </h3>
+        <p class="text-xs sm:text-sm text-naldo-silver mt-1">
+          Curso de Restauração de Carenagens e Plásticos Injetados de Motos + 4 Bônus.
+        </p>
+
+        <form id="enrollment-form" class="mt-5 space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-naldo-silver mb-1">Nome Completo</label>
+            <input type="text" id="student-name" required placeholder="Ex: João da Silva" class="w-full px-4 py-3 rounded-xl bg-naldo-dark border border-white/15 text-white text-sm focus:border-naldo-electric focus:outline-none" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-naldo-silver mb-1">Seu Melhor E-mail</label>
+              <input type="email" id="student-email" required placeholder="seu@email.com" class="w-full px-4 py-3 rounded-xl bg-naldo-dark border border-white/15 text-white text-sm focus:border-naldo-electric focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-naldo-silver mb-1">WhatsApp com DDD</label>
+              <input type="tel" id="student-phone" required placeholder="(88) 9 9999-9999" class="w-full px-4 py-3 rounded-xl bg-naldo-dark border border-white/15 text-white text-sm focus:border-naldo-electric focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-naldo-silver mb-2">Forma de Pagamento</label>
+            <div class="grid grid-cols-2 gap-3">
+              <button type="button" id="pay-pix-btn" onclick="selectPayment('pix')" class="p-3 rounded-xl border-2 border-naldo-electric bg-naldo-cyan/15 text-left transition-all cursor-pointer">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-sm text-white"><i class="fa-brands fa-pix text-naldo-electric mr-1"></i> PIX</span>
+                  <span class="text-[10px] font-bold bg-emerald-500/20 text-emerald-300 px-1.5 py-0.5 rounded">50% OFF</span>
+                </div>
+                <div class="text-xs text-naldo-silver mt-1">R$ 297,00 à vista</div>
+              </button>
+
+              <button type="button" id="pay-card-btn" onclick="selectPayment('card')" class="p-3 rounded-xl border border-white/15 bg-naldo-dark text-left transition-all cursor-pointer">
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-sm text-white"><i class="fa-regular fa-credit-card text-naldo-electric mr-1"></i> Cartão</span>
+                </div>
+                <div class="text-xs text-naldo-silver mt-1">12x de R$ 29,64</div>
+              </button>
+            </div>
+          </div>
+
+          <div id="pix-info" class="p-3.5 rounded-xl bg-naldo-dark/90 border border-naldo-electric/30 text-xs text-naldo-silver">
+            <p class="text-white font-semibold mb-1"><i class="fa-solid fa-bolt text-naldo-electric mr-1"></i> Liberação Imediata via PIX</p>
+            <p>Ao confirmar, geraremos seu código Copia e Cola oficial. Assim que pago, seu acesso chega na hora no e-mail e WhatsApp.</p>
+          </div>
+
+          <div id="card-info" class="hidden space-y-3 p-3.5 rounded-xl bg-naldo-dark/90 border border-white/15">
+            <input type="text" placeholder="Número do Cartão" class="w-full px-3.5 py-2.5 rounded-lg bg-naldo-charcoal border border-white/15 text-white text-xs focus:border-naldo-electric focus:outline-none" />
+            <div class="grid grid-cols-2 gap-3">
+              <input type="text" placeholder="Validade (MM/AA)" class="w-full px-3.5 py-2.5 rounded-lg bg-naldo-charcoal border border-white/15 text-white text-xs focus:border-naldo-electric focus:outline-none" />
+              <input type="text" placeholder="CVV" class="w-full px-3.5 py-2.5 rounded-lg bg-naldo-charcoal border border-white/15 text-white text-xs focus:border-naldo-electric focus:outline-none" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-shine w-full bg-gradient-to-r from-naldo-cyan to-naldo-electric text-white font-black text-sm sm:text-base py-4 rounded-xl shadow-cyan-glow cursor-pointer">
+            CONCLUIR INSCRIÇÃO E LIBERAR ACESSO
+          </button>
+        </form>
+      </div>
+
+      <div id="checkout-success-step" class="hidden text-center py-4 space-y-4">
+        <div class="w-16 h-16 rounded-full bg-emerald-500/20 border-2 border-emerald-400 text-emerald-400 flex items-center justify-center text-3xl mx-auto">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3 class="font-display font-black text-2xl text-white">Pré-Matrícula Realizada!</h3>
+        <p id="success-message" class="text-sm text-naldo-silver">
+          Parabéns! Sua vaga está reservada com 50% de desconto.
+        </p>
+
+        <div id="pix-copy-box" class="bg-naldo-dark border border-naldo-electric/40 rounded-2xl p-4 text-left space-y-2">
+          <span class="text-xs font-bold text-naldo-electric uppercase">Chave PIX Oficial (E-mail)</span>
+          <p class="text-xs text-white font-semibold select-all">gabrielsaraivalima494@gmail.com</p>
+          <div class="flex items-center gap-2">
+            <input type="text" id="pix-code-input" readonly value="gabrielsaraivalima494@gmail.com" class="w-full bg-naldo-charcoal border border-white/15 rounded-lg px-3 py-2 text-xs text-naldo-silver font-mono" />
+            <button type="button" onclick="copyPixCode()" class="shrink-0 bg-naldo-cyan hover:bg-naldo-electric text-white font-bold text-xs px-3.5 py-2 rounded-lg cursor-pointer">
+              Copiar
+            </button>
+          </div>
+          <p id="copy-feedback" class="text-xs text-emerald-400 hidden font-semibold">Chave PIX (e-mail) copiada para a área de transferência!</p>
+        </div>
+
+        <a id="whatsapp-confirm-link" href="https://wa.me/5588921597936" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm py-3.5 px-5 rounded-xl transition-all">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Enviar Comprovante no WhatsApp do Naldo</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PREVIEW AULA DEMONSTRATIVA -->
+  <div id="preview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <div class="metallic-card metallic-border-glow w-full max-w-2xl rounded-3xl p-6 relative">
+      <button onclick="closePreviewModal()" aria-label="Fechar prévia" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="text-xs font-bold text-naldo-electric uppercase tracking-wider">Aula Demonstrativa na Bancada</span>
+      <h3 class="font-display font-black text-xl text-white mt-1">Como Devolver o Brilho Espelhado Sem Repintar a Carenagem</h3>
+      <div class="mt-4 rounded-2xl bg-naldo-dark border border-white/10 p-5 space-y-3 text-sm text-naldo-silver">
+        <p><strong class="text-white">1. Remoção da Camada Oxidada:</strong> O esbranquiçado que aparece na carenagem vermelha, azul ou preta é apenas a superfície degradada pelos raios UV — por baixo dela o pigmento original está vivo.</p>
+        <p><strong class="text-white">2. Termorrestauração + Nivelamento:</strong> Controlamos a temperatura e o refino técnico para fechar os microporos e eliminar riscos sem agredir adesivos originais.</p>
+        <p><strong class="text-white">3. Selagem UV de Fábrica:</strong> Aplicamos proteção cerâmica específica para plásticos pigmentados, garantindo reflexo profundo e toque liso por anos.</p>
+      </div>
+      <div class="mt-5 flex justify-end">
+        <button onclick="closePreviewModal(); openCheckoutModal();" class="btn-shine bg-gradient-to-r from-naldo-cyan to-naldo-electric text-white font-bold text-sm px-6 py-3 rounded-xl cursor-pointer">
+          Quero Acessar o Curso Completo
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const lightboxModal = document.getElementById('lightbox-modal');
+    function openLightbox(photoSrc, title, desc) {
+      document.getElementById('lightbox-img').src = photoSrc;
+      document.getElementById('lightbox-title').textContent = title;
+      document.getElementById('lightbox-desc').textContent = desc;
+      lightboxModal.classList.remove('hidden');
+      lightboxModal.classList.add('flex');
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+    }
+
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    const motosSlider = document.getElementById('motosPerWeek');
+    const ticketSlider = document.getElementById('avgTicket');
+    const motosVal = document.getElementById('motosPerWeekValue');
+    const ticketVal = document.getElementById('avgTicketValue');
+    const weeklyProfitEl = document.getElementById('weeklyProfit');
+    const monthlyRevEl = document.getElementById('monthlyRevenue');
+    const monthlyProfitEl = document.getElementById('monthlyProfit');
+    const annualRevEl = document.getElementById('annualRevenue');
+
+    function formatBRL(value) {
+      return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    }
+
+    function updateSimulator() {
+      const motos = parseInt(motosSlider.value, 10);
+      const ticket = parseInt(ticketSlider.value, 10);
+
+      motosVal.textContent = motos === 1 ? '1 moto' : `${motos} motos`;
+      ticketVal.textContent = `R$ ${ticket}`;
+
+      const costPerMoto = 18;
+      const weeklyProfit = motos * (ticket - costPerMoto);
+      const monthlyRevenue = motos * 4 * ticket;
+      const monthlyProfit = weeklyProfit * 4;
+      const annualRevenue = monthlyRevenue * 12;
+
+      weeklyProfitEl.textContent = formatBRL(weeklyProfit);
+      monthlyRevEl.textContent = formatBRL(monthlyRevenue);
+      monthlyProfitEl.textContent = formatBRL(monthlyProfit);
+      annualRevEl.textContent = formatBRL(annualRevenue);
+    }
+
+    motosSlider.addEventListener('input', updateSimulator);
+    ticketSlider.addEventListener('input', updateSimulator);
+    updateSimulator();
+
+    document.querySelectorAll('.accordion-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const item = header.parentElement;
+        const content = item.querySelector('.accordion-content');
+        const icon = header.querySelector('.fa-chevron-down');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.accordion-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.accordion-header .fa-chevron-down').forEach(i => i.classList.remove('rotate-180'));
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.classList.add('rotate-180');
+        }
+      });
+    });
+
+    document.querySelectorAll('.faq-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const item = header.parentElement;
+        const content = item.querySelector('.faq-content');
+        const icon = header.querySelector('.fa-plus');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-header .fa-plus').forEach(i => i.classList.remove('rotate-45'));
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.classList.add('rotate-45');
+        }
+      });
+    });
+
+    const checkoutModal = document.getElementById('checkout-modal');
+    const previewModal = document.getElementById('preview-modal');
+    let selectedPaymentMethod = 'pix';
+
+    function openCheckoutModal() {
+      document.getElementById('checkout-form-step').classList.remove('hidden');
+      document.getElementById('checkout-success-step').classList.add('hidden');
+      checkoutModal.classList.remove('hidden');
+      checkoutModal.classList.add('flex');
+    }
+
+    function closeCheckoutModal() {
+      checkoutModal.classList.add('hidden');
+      checkoutModal.classList.remove('flex');
+    }
+
+    function openPreviewModal() {
+      previewModal.classList.remove('hidden');
+      previewModal.classList.add('flex');
+    }
+
+    function closePreviewModal() {
+      previewModal.classList.add('hidden');
+      previewModal.classList.remove('flex');
+    }
+
+    function selectPayment(method) {
+      selectedPaymentMethod = method;
+      const pixBtn = document.getElementById('pay-pix-btn');
+      const cardBtn = document.getElementById('pay-card-btn');
+      const pixInfo = document.getElementById('pix-info');
+      const cardInfo = document.getElementById('card-info');
+
+      if (method === 'pix') {
+        pixBtn.className = 'p-3 rounded-xl border-2 border-naldo-electric bg-naldo-cyan/15 text-left transition-all cursor-pointer';
+        cardBtn.className = 'p-3 rounded-xl border border-white/15 bg-naldo-dark text-left transition-all cursor-pointer';
+        pixInfo.classList.remove('hidden');
+        cardInfo.classList.add('hidden');
+      } else {
+        cardBtn.className = 'p-3 rounded-xl border-2 border-naldo-electric bg-naldo-cyan/15 text-left transition-all cursor-pointer';
+        pixBtn.className = 'p-3 rounded-xl border border-white/15 bg-naldo-dark text-left transition-all cursor-pointer';
+        cardInfo.classList.remove('hidden');
+        pixInfo.classList.add('hidden');
+      }
+    }
+
+    document.getElementById('enrollment-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('student-name').value.trim();
+      const email = document.getElementById('student-email').value.trim();
+
+      document.getElementById('checkout-form-step').classList.add('hidden');
+      document.getElementById('checkout-success-step').classList.remove('hidden');
+
+      const pixBox = document.getElementById('pix-copy-box');
+      const successMsg = document.getElementById('success-message');
+      const waLink = document.getElementById('whatsapp-confirm-link');
+
+      if (selectedPaymentMethod === 'pix') {
+        pixBox.classList.remove('hidden');
+        successMsg.innerHTML = `Olá <strong class="text-white">${name}</strong>! Transfira para a chave PIX por e-mail (<strong>gabrielsaraivalima494@gmail.com</strong>) para concluir sua inscrição de <strong class="text-emerald-400">R$ 297,00</strong>. O acesso será enviado para <strong class="text-white">${email}</strong>.`;
+      } else {
+        pixBox.classList.add('hidden');
+        successMsg.innerHTML = `Parabéns <strong class="text-white">${name}</strong>! Sua inscrição em <strong class="text-naldo-electric">12x de R$ 29,64</strong> foi processada. Enviamos os dados de acesso para <strong class="text-white">${email}</strong>.`;
+      }
+
+      const encodedText = encodeURIComponent(`Olá Naldo! Acabei de fazer minha inscrição no Curso de Restauração de Carenagens e Plásticos Injetados de Motos (${name}).`);
+      waLink.href = `https://wa.me/5588921597936?text=${encodedText}`;
+    });
+
+    function copyPixCode() {
+      const input = document.getElementById('pix-code-input');
+      input.select();
+      input.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        const feedback = document.getElementById('copy-feedback');
+        feedback.classList.remove('hidden');
+        setTimeout(() => feedback.classList.add('hidden'), 3500);
+      } catch (err) {}
+    }
+  </script>
+</body>
+</html>
